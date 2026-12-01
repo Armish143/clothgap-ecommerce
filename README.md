@@ -98,3 +98,14 @@ When deploying the frontend, set `VITE_API_URL` to the backend URL ending in `/a
 - Image upload instead of image URLs
 - Email confirmation for orders
 - Automated tests
+
+## Known limitations
+- Coupons count how often they are used, but have no maximum-use or per-customer limit yet.
+- Stock is tracked per product, not per size.
+- The login token is kept in `localStorage`. This is simple, but an httpOnly cookie would be safer in production.
+- There are no automated tests yet.
+
+## Author
+Armish Noor, BS Information Technology (University of the Punjab, 2026), Gujranwala, Pakistan
+
+[GitHub](https://github.com/Armish143) | [LinkedIn](https://www.linkedin.com/in/armish-noor) | aarn69870@gmail.com
